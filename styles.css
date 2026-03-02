@@ -1,0 +1,15 @@
+.body{
+    display: flex;
+}
+.content{
+    display: grid;
+    grid-template-columns: 25% 75%;
+}
+
+    .menu {
+         background-color: aqua;
+    }
+
+    .content {
+        background-color: aqua;
+    }
